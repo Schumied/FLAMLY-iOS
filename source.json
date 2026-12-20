@@ -4,6 +4,34 @@
   "sourceURL": "https://raw.githubusercontent.com/Schumied/FLAMLY-iOS/main/source.json",
   "iconURL": "https://raw.githubusercontent.com/Schumied/FLAMLY-iOS/main/icon.png",
   "subtitle": "Fitness-RPG für iPhone und iPad",
-  "apps": [],
+  "apps": [
+    {
+      "name": "FLAMLY",
+      "developerName": "Schumied",
+      "bundleIdentifier": "com.schumied.flamly",
+      "iconURL": "https://raw.githubusercontent.com/Schumied/FLAMLY-iOS/main/icon.png",
+      "localizedDescription": "Trainiere mit deinem eigenen Plan und erkunde den Dungeon in FLAMLY.",
+      "versions": [
+        {
+          "version": "0.5.9",
+          "buildVersion": "2",
+          "localizedDescription": "Erste offizielle FLAMLY-Veröffentlichung über SideStore. Zukünftige Updates direkt auf dem iPhone verfügbar.",
+          "date": "2026-12-20T01:29:01Z",
+          "downloadURL": "https://github.com/Schumied/FLAMLY-iOS/releases/download/v0.5.9/FLAMLY.ipa",
+          "size": 72911600,
+          "minOSVersion": "15.0"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      },
+      "version": "0.5.9",
+      "versionDate": "2026-12-20T01:29:01Z",
+      "versionDescription": "Erste offizielle FLAMLY-Veröffentlichung über SideStore. Zukünftige Updates direkt auf dem iPhone verfügbar.",
+      "size": 72911600,
+      "downloadURL": "https://github.com/Schumied/FLAMLY-iOS/releases/download/v0.5.9/FLAMLY.ipa"
+    }
+  ],
   "news": []
 }
