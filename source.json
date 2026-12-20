@@ -13,6 +13,15 @@
       "localizedDescription": "Trainiere mit deinem eigenen Plan und erkunde den Dungeon in FLAMLY.",
       "versions": [
         {
+          "version": "0.5.10",
+          "buildVersion": "3",
+          "localizedDescription": "Aktualisierung der iOS-Verteilung. Spielstand und Spielregeln bleiben unverändert.",
+          "date": "2026-12-20T02:10:17Z",
+          "downloadURL": "https://github.com/Schumied/FLAMLY-iOS/releases/download/v0.5.10/FLAMLY.ipa",
+          "size": 72600676,
+          "minOSVersion": "15.0"
+        },
+        {
           "version": "0.5.9",
           "buildVersion": "2",
           "localizedDescription": "Erste offizielle FLAMLY-Veröffentlichung über SideStore. Zukünftige Updates direkt auf dem iPhone verfügbar.",
@@ -26,11 +35,11 @@
         "entitlements": [],
         "privacy": {}
       },
-      "version": "0.5.9",
-      "versionDate": "2026-12-20T01:29:01Z",
-      "versionDescription": "Erste offizielle FLAMLY-Veröffentlichung über SideStore. Zukünftige Updates direkt auf dem iPhone verfügbar.",
-      "size": 72911600,
-      "downloadURL": "https://github.com/Schumied/FLAMLY-iOS/releases/download/v0.5.9/FLAMLY.ipa"
+      "version": "0.5.10",
+      "versionDate": "2026-12-20T02:10:17Z",
+      "versionDescription": "Aktualisierung der iOS-Verteilung. Spielstand und Spielregeln bleiben unverändert.",
+      "size": 72600676,
+      "downloadURL": "https://github.com/Schumied/FLAMLY-iOS/releases/download/v0.5.10/FLAMLY.ipa"
     }
   ],
   "news": []
