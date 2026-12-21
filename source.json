@@ -13,6 +13,15 @@
       "localizedDescription": "Trainiere mit deinem eigenen Plan und erkunde den Dungeon in FLAMLY.",
       "versions": [
         {
+          "version": "0.5.11",
+          "buildVersion": "4",
+          "localizedDescription": "# FLAMLY – Großes Bestiarium- & Ausrüstungsupdate  **Neue Gegner** - 50 neue Gegnerarten – insgesamt 126. - 25 neue Designs und 25 individuelle Varianten. - Neue Angriffe, Projektile und visuelle Effekte.  **Ausrüstung & Set-Boni** - 40 neue Ausrüstungsgegenstände – insgesamt 244. - 52 neue Sets – insgesamt 67. - 104 zusätzliche Set-Bonusstufen. - Über 82 % aller Ausrüstungsgegenstände gehören einem Set an. - Spezialisierte Boni für Muskelgruppen, kritische Treffer, Heilung, Verteidigung und Bosskämpfe. - Sechs neue Truhensets und zehn neue Materialien.  **Animationen & Grafik** - Umfangreich überarbeitete Gegneranimationen. - Flüssigere Flug-, Schwimm- und Schwebeanimationen. - Individuelle Ruhebewegungen und Partikeleffekte. - Verbesserte Angriffe, Gegnerkonturen und Farbvarianten.  **Technische Verbesserungen** - Effizientere Wiederverwendung von Grafikressourcen. - Animationsvorschau für alle 126 Gegner. - Fehlerkorrekturen und Stabilitätsverbesserungen. - Bestehende Spielstände bleiben kompatibel.",
+          "date": "2026-12-21T12:19:21Z",
+          "downloadURL": "https://github.com/Schumied/FLAMLY-iOS/releases/download/v0.5.11/FLAMLY.ipa",
+          "size": 79877312,
+          "minOSVersion": "15.0"
+        },
+        {
           "version": "0.5.10",
           "buildVersion": "3",
           "localizedDescription": "Aktualisierung der iOS-Verteilung. Spielstand und Spielregeln bleiben unverändert.",
@@ -35,11 +44,11 @@
         "entitlements": [],
         "privacy": {}
       },
-      "version": "0.5.10",
-      "versionDate": "2026-12-20T02:10:17Z",
-      "versionDescription": "Aktualisierung der iOS-Verteilung. Spielstand und Spielregeln bleiben unverändert.",
-      "size": 72600676,
-      "downloadURL": "https://github.com/Schumied/FLAMLY-iOS/releases/download/v0.5.10/FLAMLY.ipa"
+      "version": "0.5.11",
+      "versionDate": "2026-12-21T12:19:21Z",
+      "versionDescription": "# FLAMLY – Großes Bestiarium- & Ausrüstungsupdate  **Neue Gegner** - 50 neue Gegnerarten – insgesamt 126. - 25 neue Designs und 25 individuelle Varianten. - Neue Angriffe, Projektile und visuelle Effekte.  **Ausrüstung & Set-Boni** - 40 neue Ausrüstungsgegenstände – insgesamt 244. - 52 neue Sets – insgesamt 67. - 104 zusätzliche Set-Bonusstufen. - Über 82 % aller Ausrüstungsgegenstände gehören einem Set an. - Spezialisierte Boni für Muskelgruppen, kritische Treffer, Heilung, Verteidigung und Bosskämpfe. - Sechs neue Truhensets und zehn neue Materialien.  **Animationen & Grafik** - Umfangreich überarbeitete Gegneranimationen. - Flüssigere Flug-, Schwimm- und Schwebeanimationen. - Individuelle Ruhebewegungen und Partikeleffekte. - Verbesserte Angriffe, Gegnerkonturen und Farbvarianten.  **Technische Verbesserungen** - Effizientere Wiederverwendung von Grafikressourcen. - Animationsvorschau für alle 126 Gegner. - Fehlerkorrekturen und Stabilitätsverbesserungen. - Bestehende Spielstände bleiben kompatibel.",
+      "size": 79877312,
+      "downloadURL": "https://github.com/Schumied/FLAMLY-iOS/releases/download/v0.5.11/FLAMLY.ipa"
     }
   ],
   "news": []
